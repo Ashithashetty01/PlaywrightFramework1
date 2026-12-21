@@ -2,9 +2,9 @@ import {test} from '@playwright/test'
 test.describe.only('describe',async()=>
 {
     // console.log("Hi")
-    test.only('test1',async({page})=>
-    await page.goto("https://www.amazon.com/"))//execute only this
-     console.log("Hi") //execute the printing stmt bcz it dont have await
+    // test.only('test1',async({page})=>
+    // await page.goto("https://www.amazon.com/"))//execute only this
+    //  console.log("Hi") //execute the printing stmt bcz it dont have await
     test('test2',async({page})=>
     await page.goto("https://www.flipkart.com/"))
 }) 
